@@ -58,7 +58,7 @@ jobs:
           path-to-lcov: coverage.out
 
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
 
       - name: Build
         env:
